@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+/* I ALREADY HATE REACT!!!!!!......  */
+
+
+.NAVBAR{
+    animation: forNavbar;
+    animation-duration: 0.7s;
+}
+
+@keyframes forNavbar {
+    0%{
+        transform: translateY(-50vh);
+    }100%{
+        transform: translateY(0vh);
+    }
+}
